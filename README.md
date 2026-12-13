@@ -1,29 +1,25 @@
-# Iris Flower Classification
+#Iris Flower Classification
 
-This project trains a logistic regression model to classify Iris flowers into
-`Iris-setosa`, `Iris-versicolor`, and `Iris-virginica` using four measurements:
+Ever wondered if a computer can tell different flowers apart just by looking at their measurements? That’s what this project does. It uses a machine learning model (logistic regression) to figure out whether an Iris flower is an Iris-setosa, Iris-versicolor, or Iris-virginica.
+To make its guess, the model just looks at four basic measurements:
+• How long and wide the sepal is
+• How long and wide the petal is
 
-- Sepal length
-- Sepal width
-- Petal length
-- Petal width
+#Getting Started
 
-## Run
+Want to try it out? Just install the needed libraries and run the script:
+powershell
+python Task_1.py
+Use code with caution.
+What’s actually happening when you run this:
+The script takes the flower dataset and holds back 20% of it as a final exam, using the other 80% to teach the model. It evens out the measurements so no single number throws off the math, and then shows you a report card on how well it performed.
+Want to tweak it? You can pass --data to test your own CSV file, or --test-size if you want to change how much data gets held back for testing.
 
-```powershell
-python -m pip install -r requirements.txt
-python iris_classifier.py
-```
+#How the Grading Works (The Basics)
 
-The script uses a stratified 80/20 train/test split, standardizes features, and
-reports test accuracy, precision, recall, F1 score, and a confusion matrix.
-Use `--data` to provide another CSV path or `--test-size` to change the test
-fraction.
-
-## Classification concepts
-
-Classification predicts a discrete label from input features. The model learns
-patterns from labeled training rows, then is evaluated on unseen test rows.
-Accuracy is the fraction of correct predictions. Precision measures how many
-predicted samples for a species are correct, recall measures how many actual
-samples for that species were found, and F1 combines precision and recall.
+If you're new to machine learning, here is a plain-English breakdown of the results you'll see:
+• Classification: Basically sorting things into buckets. The model studies past examples to learn the patterns, then tries to sort new flowers it hasn't seen before.
+• Accuracy: The overall grade—how many flowers did the model get right out of the total?
+• Precision: When the model claims a flower is a Setosa, how often is it actually telling the truth?
+• Recall: Out of all the real Setosas hiding in the test batch, how many did the model successfully catch?
+• F1 Score: A combined score that balances precision and recall so you get the full picture in one number.
