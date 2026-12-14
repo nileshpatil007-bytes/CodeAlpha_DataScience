@@ -1,4 +1,4 @@
-#Iris Flower Classification
+## Iris Flower Classification
 
 Ever wondered if a computer can tell different flowers apart just by looking at their measurements? That’s what this project does. It uses a machine learning model (logistic regression) to figure out whether an Iris flower is an Iris-setosa, Iris-versicolor, or Iris-virginica.
 To make its guess, the model just looks at four basic measurements:
@@ -34,9 +34,7 @@ One clear change is the sharp rise in unemployment during April and May 2020,
 followed by a drop in June. This happened during the COVID-19 lockdown period.
 The data also shows differences between rural and urban areas.
 
-
-
-### A note about the results
+## A note about the results
 
 The data covers May 2019 to June 2020, so it is too short to confirm a repeating
 seasonal pattern. The reported averages are not population-weighted, and the
