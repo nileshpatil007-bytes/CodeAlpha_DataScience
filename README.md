@@ -23,3 +23,21 @@ If you're new to machine learning, here is a plain-English breakdown of the resu
 • Precision: When the model claims a flower is a Setosa, how often is it actually telling the truth?
 • Recall: Out of all the real Setosas hiding in the test batch, how many did the model successfully catch?
 • F1 Score: A combined score that balances precision and recall so you get the full picture in one number.
+
+## Task 2: Unemployment in India
+
+This project looks at unemployment in India using the supplied monthly CSV file.
+The Python script studies the data, compares unemployment across months and
+regions, and creates charts to make the changes easier to see.
+
+One clear change is the sharp rise in unemployment during April and May 2020,
+followed by a drop in June. This happened during the COVID-19 lockdown period.
+The data also shows differences between rural and urban areas.
+
+
+
+### A note about the results
+
+The data covers May 2019 to June 2020, so it is too short to confirm a repeating
+seasonal pattern. The reported averages are not population-weighted, and the
+analysis shows trends rather than proving what caused them.
