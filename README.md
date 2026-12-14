@@ -5,7 +5,7 @@ To make its guess, the model just looks at four basic measurements:
 • How long and wide the sepal is
 • How long and wide the petal is
 
-#Getting Started
+*Getting Started*
 
 Want to try it out? Just install the needed libraries and run the script:
 powershell
