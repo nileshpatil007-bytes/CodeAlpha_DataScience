@@ -15,7 +15,7 @@ What’s actually happening when you run this:
 The script takes the flower dataset and holds back 20% of it as a final exam, using the other 80% to teach the model. It evens out the measurements so no single number throws off the math, and then shows you a report card on how well it performed.
 Want to tweak it? You can pass --data to test your own CSV file, or --test-size if you want to change how much data gets held back for testing.
 
-#How the Grading Works (The Basics)
+*How the Grading Works (The Basics)*
 
 If you're new to machine learning, here is a plain-English breakdown of the results you'll see:
 • Classification: Basically sorting things into buckets. The model studies past examples to learn the patterns, then tries to sort new flowers it hasn't seen before.
