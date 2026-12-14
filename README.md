@@ -41,3 +41,4 @@ The data also shows differences between rural and urban areas.
 The data covers May 2019 to June 2020, so it is too short to confirm a repeating
 seasonal pattern. The reported averages are not population-weighted, and the
 analysis shows trends rather than proving what caused them.
+
