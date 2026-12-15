@@ -39,3 +39,39 @@ The data also shows differences between rural and urban areas.
 The data covers May 2019 to June 2020, so it is too short to confirm a repeating
 seasonal pattern. The reported averages are not population-weighted, and the
 analysis shows trends rather than proving what caused them.
+
+
+## Task 3: Car Price Prediction with Machine Learning
+
+A machine learning project that predicts the selling price of cars based on key vehicle specifications and brand features.
+
+## Overview
+Determining the right price for a used or new car depends on multiple factors like engine power, fuel efficiency, and brand reputation. In this project, I built a regression pipeline to analyze historical car data, engineer relevant features, and predict car prices accurately.
+
+## Key Features & Workflow
+- **Data Preprocessing & Cleaning:** Handled missing values, formatted categorical variables (such as brand and fuel type), and removed outliers.
+- **Feature Engineering:** Extracted and selected high-impact features including **brand goodwill, horsepower, and mileage**.
+- **Model Training:** Trained and compared regression models (e.g., Linear Regression, Random Forest Regressor) using **Scikit-learn**.
+- **Evaluation & Visualization:** Assessed model accuracy using metrics like **R² Score**, **MAE**, and **RMSE**, and visualized actual vs. predicted prices using **Matplotlib**.
+
+## Tech Stack
+- **Language:** Python
+- **Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib
+
+
+# Task 4: Sales Prediction using Python
+
+A data science and machine learning project focused on forecasting future product sales based on advertising spend, target segments, and marketing platforms.
+
+## Overview
+Businesses rely on data-driven insights to allocate their marketing budgets effectively. This project analyzes how advertising across different platforms impacts overall sales, helping optimize future marketing strategies and maximize return on investment (ROI).
+
+## Key Features & Workflow
+- **Data Preparation:** Cleaned raw sales datasets, transformed skewed features, and performed feature selection to isolate key drivers of revenue.
+- **Exploratory Data Analysis (EDA):** Analyzed correlations between advertising spend across various channels (TV, Radio, Social Media/Digital) and sales outcomes.
+- **Predictive Modeling:** Built regression models to forecast future sales based on planned ad budgets and target customer segments.
+- **Business Insights:** Translated model outputs into actionable recommendations on where to increase or optimize marketing spend.
+
+## Tech Stack
+- **Language:** Python
+- **Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
