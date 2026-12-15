@@ -1,4 +1,4 @@
-## Iris Flower Classification
+## Tak 1: Iris Flower Classification
 
 Ever wondered if a computer can tell different flowers apart just by looking at their measurements? That’s what this project does. It uses a machine learning model (logistic regression) to figure out whether an Iris flower is an Iris-setosa, Iris-versicolor, or Iris-virginica.
 To make its guess, the model just looks at four basic measurements:
